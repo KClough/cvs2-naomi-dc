@@ -5,6 +5,7 @@ A build of [gibletto's Capcom vs. SNK 2 port](https://github.com/gibletto/cvs2-n
 are gibletto's work; this adds a build for the handheld, the changes below and a launcher. Tested on the RG DS Plus only.
 Its source is the `rgds` branch of [KClough/cvs2-naomi-dc](https://github.com/KClough/cvs2-naomi-dc/tree/rgds/rgds). gibletto
 doesn't support this build: please don't take problems that only it has to the original project.
+**Report problems with this build [here](https://github.com/KClough/cvs2-naomi-dc/issues).**
 
 **No disc, ROM or save is included.** You need your own copy:
 
