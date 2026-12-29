@@ -42,6 +42,8 @@ Select = coin (arcade), Start = start, Back = the port's menu, Select + Start = 
 
 - The handheld's Back button opens and closes the port's menu, in place of Select + R1 and L3 + R3 (`ports/port/sdl/input_sdl.c`).
 - Select + Start quits, since the handheld has no keyboard (same file).
+- CRT LOOK, in the menu's DISPLAY page: scanlines and a light mask over the picture, off, light or strong. It starts off
+  (`crt_look` in the .cfg; `ports/port/sdl/crt_gl.c`).
 - SDL 3.4.22 is built with `sdl-alsa.patch`: the speaker accepts 44100 Hz but plays it at 48000, which made the sound 9 %
   fast and full of gaps. The launcher asks for 48000 (`SDL_ALSA_RATE`).
 - The game is a 32-bit program and BananaOS has no 32-bit libraries, so `rt/` carries them (Debian 13's glibc, Mesa and

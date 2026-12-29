@@ -10,6 +10,7 @@
 #include <stdio.h>
 #include <string.h>
 
+#include "crt_gl.h"
 #include "sdl_front.h"
 
 #include "aica.h"
@@ -58,7 +59,11 @@ enum {
     PAGES
 };
 enum {
-    ROW_DEFAULTS = ACTIONS, ROW_RENDERER, ROW_PICTURE, ROW_SPRITES, ROW_HUD, ROW_COLORS, ROW_SCALE, ROW_FULL,
+    ROW_DEFAULTS = ACTIONS, ROW_RENDERER, ROW_PICTURE, ROW_SPRITES, ROW_HUD, ROW_COLORS,
+#ifdef CVS2_RGDS
+    ROW_LOOK,
+#endif
+    ROW_SCALE, ROW_FULL,
     ROW_RATE, ROW_VSYNC, ROW_VRR, ROW_SOUND, ROW_OUTPUT, ROW_MODE, ROW_VOLUME, ROW_WORDS, ROW_FREEPLAY, ROW_UNLOCK,
     ROW_BOSS,
 #ifdef CVS2_ARCADE
@@ -526,6 +531,10 @@ static const char* setting(int a, char* buf, size_t size) {
                  fullscreen_kind() == FULL_EXCLUSIVE ? "" : tr("  (EXCLUSIVE ONLY)"));
     } else if (a == ROW_WORDS) {
         snprintf(buf, size, "%s", words_japanese() ? "日本語" : "ENGLISH");
+#ifdef CVS2_RGDS
+    } else if (a == ROW_LOOK) {
+        snprintf(buf, size, "%s", crt_word());
+#endif
     } else if (a == ROW_COLORS) {
         snprintf(buf, size, "%s", tr(custom_color_word()));
     } else if (a == ROW_FREEPLAY) {
@@ -684,6 +693,9 @@ static const char* row_name(int a) {
     case ROW_VOLUME: return "VOLUME";
     case ROW_WORDS: return "LANGUAGE/言語";      /* the same in both, so either player finds it */
     case ROW_COLORS: return "PALETTES";
+#ifdef CVS2_RGDS
+    case ROW_LOOK: return "CRT LOOK";
+#endif
     case ROW_FREEPLAY: return "FREE PLAY";
     case ROW_UNLOCK: return "UNLOCK BOSSES";
     case ROW_BOSS: return "BOSS RUSH";
@@ -1222,6 +1234,10 @@ static void act(int up, int down, int left, int right, int enter, int reset, int
         }
     } else if ((left || right || enter) && row == ROW_WORDS) {
         words_turn();
+#ifdef CVS2_RGDS
+    } else if ((left || right || enter) && row == ROW_LOOK) {
+        crt_turn(left ? -1 : 1);
+#endif
     } else if ((left || right || enter) && row == ROW_COLORS) {
         custom_color_turn(left ? -1 : 1);
     } else if ((left || right || enter) && row == ROW_UNLOCK) {

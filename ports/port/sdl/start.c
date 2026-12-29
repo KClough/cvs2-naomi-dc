@@ -292,6 +292,10 @@ static const struct {
     { "render", "exact", ON_PC, NEEDS_ANY,
       "soft's picture: exact, fast, lite, lite+fast, half, fast+half, nofog or nosort (PLAYING.md says what each\n"
       "does)" },
+#ifdef CVS2_RGDS
+    { "crt_look", "off", ON_PC, NEEDS_ANY,
+      "The picture as a CRT shows it, scanlines and a mask: off, light or strong" },
+#endif
     { "resolution", "auto", ON_PC, NEEDS_ANY,
       "The GPU's and GL's: drawn at auto (the size it is shown at, a whole multiple of 640 by 480) or 1 to 12 times\n"
       "640 by 480" },

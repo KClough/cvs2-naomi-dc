@@ -9,6 +9,7 @@
 #include <stdlib.h>
 #include <string.h>
 
+#include "crt_gl.h"
 #include "frame_log.h"
 #include "sdl_front.h"
 #ifdef CVS2_SDL3
@@ -1065,6 +1066,9 @@ static void show_over(SDL_Texture* t, SDL_Texture* over) {
 #ifdef CVS2_SDL3
     SDL_GetRenderLogicalPresentationRect(renderer, &r);
     draw_borders(&r);
+#ifdef CVS2_RGDS
+    if (!crt_draw(renderer, t, &r))
+#endif
     SDL_RenderTexture(renderer, t, NULL, NULL);
     if ((gpu || glr) && t != screen && print_on && print_tex != NULL) {     /* screen has the text in it */
         SDL_RenderTexture(renderer, print_tex, NULL, NULL);
@@ -1533,6 +1537,9 @@ static int open_window(void) {
     const char* scale = config_get("scale");
     const char* r;
     int w, h, i, kind;
+#ifdef CVS2_RGDS
+    crt_read();
+#endif
     keep_settings = getenv("CVS2_FRAMES") == NULL;
     if (!keep_settings) {
         full = NULL;
