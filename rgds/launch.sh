@@ -1,6 +1,7 @@
 #!/bin/sh
 # Capcom vs. SNK 2 for BananaOS on the RG DS Plus, on the top screen. Plays from your own disc or ROM set; says on the screen
-# where they go when there are none. Select = coin (arcade), Start, Back = the port's menu, Select+Start = quit
+# where they go when there are none. Select = coin (arcade), Start, Back = the port's menu (EXIT THE GAME there).
+# The lower screen: the move list during a match, its pictures from the US arcade disc
 DIR=/roms/ports/cvs2-rgds
 cd "$DIR" || exit 1
 [ -f log.txt ] && mv -f log.txt log.old.txt

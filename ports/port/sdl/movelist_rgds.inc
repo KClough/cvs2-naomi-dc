@@ -221,6 +221,11 @@ static void light_find(void) {
     }
 }
 
+/* where the last touch was, before this program read any: the next one tells only what differs from it */
+static int touch_last(int fd) {
+    struct { uint32_t code; int32_t x; } slot = { ABS_MT_POSITION_X, 0 };
+    return ioctl(fd, EVIOCGMTSLOTS(sizeof slot), &slot) < 0 ? 0 : slot.x;
+}
 static int touch_open(void) {
     int i;
     for (i = 0; i < 32; i++) {
@@ -251,7 +256,7 @@ static void page_show(void) {
 
 static void* run(void* arg) {
     ML_SHOW now;
-    int page = 0, drawn = 0, on, x = 0, down = 0;
+    int page = 0, drawn = 0, on, x = touch >= 0 ? touch_last(touch) : 0, down = 0;
     (void)arg;
     setpriority(PRIO_PROCESS, (id_t)syscall(SYS_gettid), 15);   /* behind the game's own threads */
     memset(&now, 0, sizeof now);
