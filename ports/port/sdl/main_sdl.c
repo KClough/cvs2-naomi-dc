@@ -10,6 +10,9 @@
 #include <string.h>
 
 #include "crt_gl.h"
+#ifdef CVS2_RGDS
+#include "movelist.h"
+#endif
 #include "frame_log.h"
 #include "sdl_front.h"
 #ifdef CVS2_SDL3
@@ -2322,6 +2325,14 @@ int main(int argc, char** argv) {
 #ifdef CVS2_OSC
     osc_init();
 #endif
+#ifdef CVS2_RGDS
+    {
+        static char image[1024];
+        int had = game_path() != NULL && naomi_rom_image_path(game_path(), image, sizeof image);
+        movelist_start((int)SDL_GetNumberProperty(SDL_GetWindowProperties(window), SDL_PROP_WINDOW_KMSDRM_DRM_FD_NUMBER, -1),
+                       had ? image : NULL);
+    }
+#endif
     while (!quit) {
         SDL_Event e;
         diag_turn();
@@ -2523,6 +2534,9 @@ int main(int argc, char** argv) {
 #ifdef CVS2_OSC
             osc_update();
 #endif
+#ifdef CVS2_RGDS
+            movelist_frame();
+#endif
             diag_at(DIAG_SOUND);
             sdl_audio_frame();
             state_test_after(&input);
@@ -2569,6 +2583,9 @@ int main(int argc, char** argv) {
     }
 #ifdef CVS2_OSC
     osc_close();
+#endif
+#ifdef CVS2_RGDS
+    movelist_stop();
 #endif
     save_window();
 #ifdef CVS2_NETPLAY

@@ -1,0 +1,487 @@
+# English names for the game's own command lists (src/dc/pause.c), one line per list line, in its order
+0 Ryu
+Hadoken
+Shakunetsu Hadoken
+Shoryuken
+Tatsumaki Senpukyaku
+Shinku Hadoken
+Shinku Tatsumaki Senpukyaku
+Shin Shoryuken
+1 Ken
+Hadoken
+Shoryuken
+Tatsumaki Senpukyaku
+Ryusenkyaku
+Nata Otoshi Geri
+Kama Barai Geri
+Oosoto Mawashi Geri
+Inazuma Kakato Wari
+Zenpo Tenshin
+Shoryu Reppa
+Shinryuken
+Shippu Jinraikyaku
+2 Chun-Li
+Hyakuretsukyaku
+Kikoken
+Spinning Bird Kick
+Kikosho
+Hoyokusen
+3 Guile
+Sonic Boom
+Somersault Kick
+Total Wipeout
+Somersault Strike
+Sonic Hurricane
+4 Zangief
+Double Lariat
+Quick Double Lariat
+Banishing Flat
+Screw Piledriver
+Atomic Suplex
+Flying Powerbomb
+Final Atomic Buster
+Aerial Russian Slam
+5 Dhalsim
+Yoga Fire
+Yoga Flame
+Yoga Blast
+Yoga Teleport
+Yoga Stream
+Yoga Volcano
+Yoga Tempest
+6 E. Honda
+Hundred Hand Slap
+Super Zutsuki
+Super Hyakkan Otoshi
+Oicho Nage
+Oni Muso
+Orochi Kudaki
+7 Blanka
+Electric Thunder
+Rolling Attack
+Backstep Rolling
+Vertical Rolling
+Surprise Forward
+Surprise Back
+Direct Lightning
+Ground Shave Rolling
+Shout of Earth
+8 Vega
+Rolling Crystal Flash
+Sky High Claw
+Flying Barcelona Attack
+Izuna Drop
+Scarlet Terror
+Back Slash
+Short Back Slash
+Flying Barcelona Special
+Rolling Izuna Drop
+Scarlet Mirage
+Red Impact
+9 Sagat
+Tiger Shot
+Ground Tiger Shot
+Tiger Uppercut
+Tiger Crush
+Tiger Cannon
+Ground Tiger Cannon
+Tiger Genocide
+Tiger Raid
+10 Bison
+Psycho Banish
+Psycho Crusher Attack
+Double Knee Press
+Head Press
+Somersault Skull Diver
+Devil Reverse
+Bison Warp
+Knee Press Nightmare
+Mega Psycho Crusher
+11 Sakura
+Hadoken
+Shouoken
+Shunpu Renkyaku
+Air Shunpukyaku
+Okakyaku
+Sakura Otoshi
+Shinku Hadoken
+Midare Zakura
+Haru Ichiban
+12 Cammy
+Spiral Arrow
+Cannon Spike
+Axel Spin Knuckle
+Hooligan Combination
+Fatal Leg Twister
+Cross Scissors Pressure
+Razor's Edge Slicer
+Cannon Strike
+Spin Drive Smasher
+Reverse Shaft Breaker
+13 Akuma
+Gohadoken
+Zanku Hadoken
+Shakunetsu Hadoken
+Goshoryuken
+Tatsumaki Zankukyaku
+Hyakkishu
+Hyakki Gozan
+Hyakki Gosho
+Hyakki Gosai
+Hyakki Godan
+Hyakki Gotsui
+Ashura Senku
+Zenpo Tenshin
+Messatsu Gohado
+Messatsu Goshoryu
+Tenma Gozanku
+Shun Goku Satsu
+14 Morrigan
+Soul Fist
+Shadow Blade
+Vector Drain
+Valkyrie Turn
+Soul Phoenix
+Cardinal Blade
+Darkness Illusion
+15 Evil Ryu
+Hadoken
+Shakunetsu Hadoken
+Shoryuken
+Tatsumaki Senpukyaku
+Air Tatsumaki Senpukyaku
+Ashura Senku
+Shinku Hadoken
+Messatsu Goshoryu
+Shun Goku Satsu
+Metsu Hadoken
+16 Kyo
+100 Shiki Oniyaki
+212 Shiki Kototsuki You
+R.E.D. Kick
+101 Shiki Oboro Guruma
+75 Shiki Kai
+114 Shiki Aragami
+128 Shiki Kono Kizu
+127 Shiki Yano Sabi
+125 Shiki Nana Se
+Ge Shiki Migiri Ugachi
+115 Shiki Dokugami
+401 Shiki Tsumi Yomi
+402 Shiki Batsu Yomi
+Ura 108 Shiki Orochi Nagi
+Final Showdown "Mu Shiki"
+17 Iori
+108 Shiki Yami Barai
+100 Shiki Oniyaki
+127 Shiki Aoi Hana
+212 Shiki Kototsuki In
+Kuzu Kaze
+Ura 108 Shiki Ya Sakazuki
+Kin 1211 Shiki Ya Otome
+18 Terry
+Power Wave
+Burn Knuckle
+Rising Tackle
+Crack Shoot
+Power Dunk
+Power Geyser
+Buster Wolf
+19 Ryo
+Ko'ou Ken
+Kohou
+Hien Shippu Kyaku
+Zanretsuken
+Kyokugenryu Renbuken
+Moko Raijin Setsu
+Haoh Shokoken
+Ryuko Ranbu
+Tenchi Haoh Ken
+20 Mai
+Kachosen
+Ryuenbu
+Hissatsu Shinobi Bachi
+Musasabi no Mai
+Musasabi no Mai (air)
+Kagero no Mai
+Cho Hissatsu Shinobi Bachi
+Mizudori no Mai
+Kuresuzaku
+21 Kim
+Hangetsu Zan
+Hisho Kyaku
+Hien Zan
+Ku Sajin
+Ryusei Raku
+Haki Kyaku
+Ho'oh Kyaku
+Ho'oh Tenbu Kyaku
+Ho'oh Hiten Kyaku
+22 Geese
+Reppuken
+Double Reppuken
+Shippuken
+Jodan Atemi Nage
+Chudan Atemi Nage
+Gedan Atemi Nage
+Jaei Ken
+Raging Storm
+Deadly Rave
+23 Yamazaki
+Sabaki no Aikuchi
+Hebi Tsukai (High)
+Hebi Tsukai (Middle)
+Hebi Tsukai (Low)
+Hebi Damashi
+Sadomaso
+Bai Gaeshi
+Suna Kake
+Yaki Ire
+Bakudan Pachiki
+Guillotine
+Drill
+24 Raiden
+Giant Bomb
+Poison Mist
+Super Drop Kick
+Thunder Crush Bomb
+Jumping Lariat Drop
+Raiden Combination: Body Blow
+Head Butt
+Front Suplex
+Destruction Drop
+Fire Breath
+Crazy Train
+25 Rugal
+Reppuken
+Kaiser Wave
+Genocide Cutter
+God Press
+Dark Barrier
+Dark Smash
+Gigantic Pressure
+Genocide Heaven
+26 Vice
+Nail Bomb
+Gore Fest
+Tranquility
+Mayhem
+Deicide
+Deicide Slayer
+Outrage
+Ravenous
+Negative Gain
+Withering Surface
+27 Benimaru
+Raijinken
+Raijinken (Anti-Air)
+Iai Geri
+Hando Sandan Geri
+Super Inazuma Kick
+Shinku Katategoma
+Benimaru Collider
+Raikoken
+Den'ei Spark
+Electrigger
+28 Yuri
+Ko'ou Ken
+Rai'ou Ken
+Kuuga (Yuri Cho Upper)
+Ura Kuuga (Double Upper)
+Saiha
+Hyakuretsu Binta
+Haoh Shokoken
+Hien Rekko
+Hien Ho'oh Kyaku
+29 King
+Venom Strike
+Double Strike
+Surprise Rose
+Trap Shot
+Tornado Kick
+Mirage Kick
+Illusion Dance
+Silent Flash
+30 Nakoruru
+Annu Mutsube
+Lela Mutsube
+Amube Yatoro
+Kamui Rimuse
+Hang from Mamahaha
+Attack while Hanging
+Let Go of Mamahaha
+Yatoro Pokku
+Shichikapu Ai
+Kamui Mutsube
+Shichikapu Kamui Irushika
+Elelyu Kamui Rimuse
+Shirikoro Kamuinomi
+31 Orochi Iori
+108 Shiki Yami Barai
+100 Shiki Oniyaki
+127 Shiki Aoi Hana
+212 Shiki Kototsuki In
+Ura 100 Shiki Onibi
+Kin 1211 Shiki Ya Otome
+32 Balrog
+Dash Straight
+Dash Upper
+Dash Ground Straight
+Dash Ground Upper
+Turn Punch
+Buffalo Headbutt
+Crazy Buffalo
+Gigaton Blow
+33 Dan
+Gadoken
+Koryuken
+Dankukyaku
+Zenten Chohatsu
+Koten Chohatsu
+Shinku Gadoken
+Koryu Rekka
+Hissho Buraiken
+Chohatsu Densetsu
+34 Joe
+Hurricane Upper
+Slash Kick
+Tiger Kick
+Ogon no Kakato
+Bakuretsuken
+Screw Upper
+Bakuretsu Hurricane Tiger Kakato
+Double Cyclone Upper
+35 Eagle
+Manchester Black
+Canterbury Blue
+Oxford Red
+Liverpool White
+St. Andrew's Green
+Manchester Gold
+Union Jack Platinum
+36 Maki
+Genko
+Hayagake
+Saka Hayagake
+Tengu Daoshi
+Hassokyaku
+Reppukyaku
+Bushin Gorai Ha
+Tesshinho
+Ajara Tengu
+37 Kyosuke
+Cross Cutter
+Raijin Upper
+Gen'ei Wave
+Gen'ei Breaker
+Gen'ei Kick
+Kakusan Cross Cutter
+Super Raijin Upper
+Double Gen'ei Kick
+Final Symphony Remix
+38 Athena
+Psycho Ball Attack
+Psycho Sword
+New Psycho Reflector
+Phoenix Arrow
+Super Psychic Throw
+Psychic Teleport
+Shining Crystal Bit
+Crystal Shoot
+Phoenix Fang Arrow
+39 Chang
+Tekkyu Dai Kaiten
+Tekkyu Funsai Geki
+Dai Hakai Nage
+Tatsumaki Shippu Zan (Choi)
+Shisso Hisho Zan (Choi)
+Hisho Kuretsu Zan (Choi)
+Tekkyu Dai Boso
+Shin! Chozetsu Tatsumaki Shinku Zan (Choi)
+40 Todo
+Kasane Ate
+Aogi Kasane Ate
+Tobi Kasane Ate
+Tai Kuzushi
+Cho Kasane Ate
+Shingan Kazura Otoshi
+41 Rock
+Reppuken
+Double Reppuken
+Rising Tackle
+Hard Edge
+Crack Counter
+Rage Run: Dunk
+Rage Run: Save
+Rage Run: Shift
+Shinku Nage
+Rasetsu
+Raging Storm
+Shine Knuckle
+Deadly Rave Neo
+42 Hibiki
+Toma nite Kiru Nari
+Chikayorite Kiru Nari
+Suigetsu o Tsuku Nari
+Kyo o Awasu Nari
+Kamihitoe nite Kawasu Nari
+Ma o Tsumeru Koto Kan'yo Nari
+Ma o Oku Koto Kan'yo Nari
+Hassho Suru Shinki Nari
+Shi o Osorenu Kokoro Nari
+Kabane o Koeyuku Nari (Route 1)
+Kabane o Koeyuku Nari (Route 2)
+Kabane o Koeyuku Nari (Route 3)
+43 Haohmaru
+Ogi Senpu Retsu Zan
+Ogi Senpu Retsu Zan (fake)
+Ogi Kogetsu Zan
+Ogi Resshin Zan
+Tenha Fujin Zan
+Tenha Seiko Zan
+44 Yun
+Tetsuzanko
+Zessho Hoho
+Senkyutai
+Kobokushi
+Zenpo Tenshin
+Sorai Rengeki
+Raishin Mahaken (Yang)
+Yoho
+Hiten Soryujin (Yun & Yang)
+45 Shin Akuma
+Gohadoken
+Zanku Hadoken
+Shakunetsu Hadoken
+Goshoryuken
+Tatsumaki Zankukyaku
+Tenma Shuretto
+Ashura Senku
+Messatsu Gohado
+Messatsu Goshoryu
+Tenma Gozanku
+Shun Goku Satsu
+Misogi
+46 Ult. Rugal
+Reppuken
+Kaiser Wave
+God Press
+Dark Barrier
+Genocide Cutter
+Dark Smash
+Rugal Execution
+God Lane
+Gigantic Pressure
+Genocide Heaven
+Last Judgement
+G. End
+47 Rolento
+Patriot Circle
+Stinger
+Mekong Delta Attack
+Mekong Delta Air Raid
+Mekong Delta Escape
+Scouter Jump
+Take No Prisoner
+Mine Sweeper
+Steel Rain

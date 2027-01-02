@@ -260,6 +260,11 @@ static void open_output(const char* name, int excl) {
     want.freq = SND_RATE;
     out_id = find_output(name);
     target = TARGET;
+#ifdef CVS2_RGDS
+    if (getenv("CVS2_SNDQUEUE") != NULL && atof(getenv("CVS2_SNDQUEUE")) >= 1.5 && atof(getenv("CVS2_SNDQUEUE")) <= 8) {
+        target = atof(getenv("CVS2_SNDQUEUE"));     /* frames kept queued */
+    }
+#endif
 #ifdef EXCLUSIVE
     exclusive = 0;
     if (excl && open_exclusive(&want)) {

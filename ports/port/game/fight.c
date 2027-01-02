@@ -52,4 +52,11 @@ void host_fight(HOST_FIGHT* f) {
     f->decided = player_work[0].win_flag != 0;
     f->game_won = SystemWork.stage_clr_flag & 3;
     f->finish = SystemWork.akebono_type;
+#ifdef CVS2_RGDS
+    f->entry = SystemWork.entry_flag;
+    /* the game's fight scene (game.c), its body (s_play.c): load, init, sync, round, main, wait, score, exit */
+    f->match = SystemWork.game_status != PLAY_GAME || SystemWork.r_no_2 != 2 || SystemWork.r_no_3 != 2 ? 0
+             : SystemWork.stage_clr_flag && SystemWork.r_no_4 >= 6 ? 0      /* decided: its bonuses */
+             : SystemWork.r_no_4 >= 3 ? 2 : 1;
+#endif
 }

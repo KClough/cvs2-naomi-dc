@@ -11,6 +11,7 @@
 #include <string.h>
 
 #include "crt_gl.h"
+#include "movelist.h"
 #include "sdl_front.h"
 
 #include "aica.h"
@@ -61,7 +62,7 @@ enum {
 enum {
     ROW_DEFAULTS = ACTIONS, ROW_RENDERER, ROW_PICTURE, ROW_SPRITES, ROW_HUD, ROW_COLORS,
 #ifdef CVS2_RGDS
-    ROW_LOOK,
+    ROW_LOOK, ROW_LIST,
 #endif
     ROW_SCALE, ROW_FULL,
     ROW_RATE, ROW_VSYNC, ROW_VRR, ROW_SOUND, ROW_OUTPUT, ROW_MODE, ROW_VOLUME, ROW_WORDS, ROW_FREEPLAY, ROW_UNLOCK,
@@ -534,6 +535,8 @@ static const char* setting(int a, char* buf, size_t size) {
 #ifdef CVS2_RGDS
     } else if (a == ROW_LOOK) {
         snprintf(buf, size, "%s", crt_word());
+    } else if (a == ROW_LIST) {
+        snprintf(buf, size, "%s", tr(movelist_word()));
 #endif
     } else if (a == ROW_COLORS) {
         snprintf(buf, size, "%s", tr(custom_color_word()));
@@ -695,6 +698,7 @@ static const char* row_name(int a) {
     case ROW_COLORS: return "PALETTES";
 #ifdef CVS2_RGDS
     case ROW_LOOK: return "CRT LOOK";
+    case ROW_LIST: return "MOVE LIST";
 #endif
     case ROW_FREEPLAY: return "FREE PLAY";
     case ROW_UNLOCK: return "UNLOCK BOSSES";
@@ -1237,6 +1241,8 @@ static void act(int up, int down, int left, int right, int enter, int reset, int
 #ifdef CVS2_RGDS
     } else if ((left || right || enter) && row == ROW_LOOK) {
         crt_turn(left ? -1 : 1);
+    } else if ((left || right || enter) && row == ROW_LIST) {
+        movelist_turn();
 #endif
     } else if ((left || right || enter) && row == ROW_COLORS) {
         custom_color_turn(left ? -1 : 1);

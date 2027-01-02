@@ -44,6 +44,12 @@ Select = coin (arcade), Start = start, Back = the port's menu, Select + Start = 
 - Select + Start quits, since the handheld has no keyboard (same file).
 - CRT LOOK, in the menu's DISPLAY page: scanlines and a light mask over the picture, off, light or strong. It starts off
   (`crt_look` in the .cfg; `ports/port/sdl/crt_gl.c`).
+- MOVE LIST, in the menu's DISPLAY page (after 0.1.1, in no release yet): during a match, the moves of the fighter you play on
+  the lower screen, with the buttons as you have set them; a touch on its left or right half turns the page. It starts on
+  (`move_list` in the .cfg; `ports/port/sdl/movelist.c`). The lettering, faces and badges are read from your own disc image as
+  it runs, so only the US arcade disc (GDL-0008) has it: with another the lower screen stays dark. The moves are the game's own
+  lists (`src/dc/pause.c`) with English names, made into `ml_data.h` by `python3 rgds/movelist/gen.py`.
+- `CVS2_SNDQUEUE` in the environment, 1.5 to 8: how many frames of sound are kept queued, for trying out.
 - SDL 3.4.22 is built with `sdl-alsa.patch`: the speaker accepts 44100 Hz but plays it at 48000, which made the sound 9 %
   fast and full of gaps. The launcher asks for 48000 (`SDL_ALSA_RATE`).
 - The game is a 32-bit program and BananaOS has no 32-bit libraries, so `rt/` carries them (Debian 13's glibc, Mesa and

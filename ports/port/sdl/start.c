@@ -295,6 +295,8 @@ static const struct {
 #ifdef CVS2_RGDS
     { "crt_look", "off", ON_PC, NEEDS_ANY,
       "The picture as a CRT shows it, scanlines and a mask: off, light or strong" },
+    { "move_list", "on", ON_PC, NEEDS_ANY,
+      "The fighter's moves on the lower screen: on or off" },
 #endif
     { "resolution", "auto", ON_PC, NEEDS_ANY,
       "The GPU's and GL's: drawn at auto (the size it is shown at, a whole multiple of 640 by 480) or 1 to 12 times\n"

@@ -72,6 +72,10 @@ typedef struct {
     int8_t versus;                          /* two people's fight */
     int8_t decided, game_won;               /* the round's winner is known; the sides that won the game with it, a bit each */
     int8_t finish;                          /* the finishing blow's effect: 0 none, from 2 a super's */
+#ifdef CVS2_RGDS
+    int8_t entry;                           /* the sides people play, a bit each: 0 in the demos */
+    int8_t match;                           /* 0 no match, 1 its files or the next round's works, 2 from a round's call on */
+#endif
 } HOST_FIGHT;
 
 /* port/game/program.c: the arcade's game (arc) and test program (test), the Dreamcast's program (dc) */
